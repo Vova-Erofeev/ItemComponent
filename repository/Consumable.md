@@ -4,7 +4,7 @@
 ### animation
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает тип анимации при съедании предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
+| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации во время съедании предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
 
 ### consume_seconds
 | Placeholder | Описание |
