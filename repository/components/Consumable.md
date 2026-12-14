@@ -42,12 +42,12 @@
 ### on_consume_effects/type/play_sound
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.sound%` | Показывает ID звука при съедании предмета |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.sound%` | Показывает ID звука, воспроизводящегося при съедании предмета |
 
 ### on_consume_effects/type/remove_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.remove_effects%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID снимаемых эффектов при съедании предмета |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.remove_effects%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID эффектов, снимающихся при съедании предмета |
 
 ### on_consume_effects/type/teleport_randomly
 | Placeholder | Описание |
