@@ -4,7 +4,7 @@
 ### animation
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации во время съедании предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
+| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации во время съедания предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
 
 ### consume_seconds
 | Placeholder | Описание |
@@ -47,7 +47,7 @@
 ### on_consume_effects/type/remove_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.remove_effects%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID снимаемых эффекты при съедании предмета |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.remove_effects%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID снимаемых эффектов при съедании предмета |
 
 ### on_consume_effects/type/teleport_randomly
 | Placeholder | Описание |
