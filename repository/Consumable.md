@@ -4,7 +4,7 @@
 ### animation
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает тип анимации при съедании предмета |
+| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает тип анимации при съедании предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
 
 ### consume_seconds
 | Placeholder | Описание |
@@ -15,6 +15,11 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:has_consume_particles%` <br><br> Пример: `%itemcomponent_mainhand:consumable:has_consume_particles%` | Показывает, выделяются ли частицы при съедании предмета |
+
+### sound
+| Placeholder | Описание |
+|-|-|
+| `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука во время съедания предмета |
 
 ## on_consume_effects
 | Placeholder | Описание |
@@ -37,14 +42,14 @@
 ### on_consume_effects/type/play_sound
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.sound%` | Показывает звук при съедании предмета |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.sound%` | Показывает ID звука при съедании предмета |
 
 ### on_consume_effects/type/remove_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.remove_effects%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает снимаемые эффекты при съедании предмета |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.remove_effects%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.remove_effects%` | Показывает ID снимаемых эффекты при съедании предмета |
 
 ### on_consume_effects/type/teleport_randomly
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.diameter%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.diameter%` | Показывает диаметр, в пределах которого можно телепортироваться (`<line_2>`) |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.diameter%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.diameter%` | Показывает диаметр, в пределах которого можно телепортироваться |
