@@ -1,9 +1,9 @@
 # Компонент «Custom Model Data»
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#custom_model_data)
 
-| Placeholder |
-|-|
-| `%itemcomponent_<slot>:custom_model_data:colors%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:colors%` |
-| `%itemcomponent_<slot>:custom_model_data:flags%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:flags%` |
-| `%itemcomponent_<slot>:custom_model_data:floats%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:floats%` |
-| `%itemcomponent_<slot>:custom_model_data:strings%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:strings%` |
+| Placeholder | Описание |
+|-|-|
+| `%itemcomponent_<slot>:custom_model_data:colors%` <br> `%itemcomponent_<slot>:custom_model_data:colors.<index>%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:colors%` <br> `%itemcomponent_mainhand:custom_model_data:colors%` | Показывает значение цвета из списка `colors`, используемое для окрашивания слоёв модели предмета в ресурспаке |
+| `%itemcomponent_<slot>:custom_model_data:flags%` <br> `%itemcomponent_<slot>:custom_model_data:flags.<index>%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:flags%` <br> `%itemcomponent_mainhand:custom_model_data:flags.0%` | Показывает значение из списка `flags`, используемое для переключения состояний модели в ресурспаке <br><br> `false` / `true` |
+| `%itemcomponent_<slot>:custom_model_data:floats%` <br> `%itemcomponent_<slot>:custom_model_data:floats.<index>%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:floats%` <br> `%itemcomponent_mainhand:custom_model_data:floats.0%` | Показывает дробное число из списка `floats`, используемое для выбора модели предмета в ресурспаке |
+| `%itemcomponent_<slot>:custom_model_data:strings%` <br> `%itemcomponent_<slot>:custom_model_data:strings.<index>%` <br><br> Пример: `%itemcomponent_mainhand:custom_model_data:strings%` <br> `%itemcomponent_mainhand:custom_model_data:strings%` | Показывает строку из списка `strings` по которой ресурспак определяет вариант текстуры или модели |
