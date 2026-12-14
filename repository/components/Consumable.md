@@ -4,7 +4,7 @@
 ### animation
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации во время съедания предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
+| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации, воспроизводящейся во время съедания предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
 
 ### consume_seconds
 | Placeholder | Описание |
@@ -19,18 +19,18 @@
 ### sound
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука во время съедания предмета |
+| `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука, воспроизводящегося во время съедания предмета |
 
 ## on_consume_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк (`<line_1>`) |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк <br><br> **В других примерах используется, как** `<line_1>` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.type%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.type%` | Показывает тип эффекта при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly` |
 
 ### on_consume_effects/type/apply_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.count%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов (`<line_2>`) |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.count%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов <br><br> **В других примерах используется, как** `<line_2>` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.ambient%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.amplifier%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.amplifier%` | Показывает силу эффекта |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.duration%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.duration%` | Показывает длительность эффекта |
