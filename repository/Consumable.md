@@ -1,4 +1,4 @@
-# Consumable
+# Компонент «Consumable»
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#consumable)
 
 ### animation
@@ -14,7 +14,7 @@
 ### has_consume_particles
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:has_consume_particles%` <br><br> Пример: `%itemcomponent_mainhand:consumable:has_consume_particles%` | Показывает, выделяются ли частицы при съедании предмета |
+| `%itemcomponent_<slot>:consumable:has_consume_particles%` <br><br> Пример: `%itemcomponent_mainhand:consumable:has_consume_particles%` | Показывает, выделяются ли частицы при съедании предмета <br><br> `false` / `true` |
 
 ### sound
 | Placeholder | Описание |
@@ -31,12 +31,12 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.count%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов (`<line_2>`) |
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.ambient%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.ambient%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.amplifier%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.amplifier%` | Показывает силу эффекта |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.duration%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.duration%` | Показывает длительность эффекта |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.id%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.id%` | Показывает ID эффекта |
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.show_icon%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_icon%` | Показывает, отображается ли иконка эффекта |
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.show_particles%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_particles%` | Показывает, отображаются ли частицы от эффекта |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.show_icon%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_icon%` | Показывает, отображается ли иконка эффекта <br><br> `false` / `true` |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.effects.<line_2>.show_particles%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_particles%` | Показывает, отображаются ли частицы от эффекта <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<line_1>.probability%` <br><br> Пример: `%itemcomponent_mainhand:consumable:on_consume_effects.0.probability%` | Показывает шанс срабатывания эффекта |
 
 ### on_consume_effects/type/play_sound
