@@ -32,4 +32,4 @@
 | `%itemcomponent_<slot>:custom_model_data:strings.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:strings.count%` | Показывает количество строк со строчками из списка `strings` <br><br> **В других примерах: его значения используются, как `<index>` (счёт с 0)** |
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:custom_model_data:strings%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:strings%` | Показывает все строки из списка `strings`, используемые для определения варианта текстуры или модели в ресурспаке |
-| `%itemcomponent_<slot>:custom_model_data:strings.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:strings.0%` | Показывает строку из списка `strings`, используемое для определения варианта текстуры или модели в ресурспаке |
+| `%itemcomponent_<slot>:custom_model_data:strings.<index>%` <br><br> Пример: <br> `%itemcomponent_mainhand:custom_model_data:strings.0%` | Показывает строку из списка `strings`, используемую для определения варианта текстуры или модели в ресурспаке |
