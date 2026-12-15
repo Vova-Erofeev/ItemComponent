@@ -4,8 +4,11 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:enchantments:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:count%` | Показывает количество зачарований |
-| `%itemcomponent_<slot>:enchantments:has.<enchantment>%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:has.power%` | Показывает есть ли (`false` / `true`) зачарование |
+| | |
+| `%itemcomponent_<slot>:enchantments:has.<enchantment>%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:has.power%` | Показывает есть ли зачарование <br><br> `false` / `true`|
+| | |
 | `%itemcomponent_<slot>:enchantments:level.<enchantment>%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:level.sharpness%` | Показывает уровень зачарования |
+| | |
 | `%itemcomponent_<slot>:enchantments:list%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:list%` | Показывает список ID зачарований |
 
 > [!NOTE]
