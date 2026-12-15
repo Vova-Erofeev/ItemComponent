@@ -17,7 +17,7 @@
 | `%itemcomponent_<slot>:enchantments:<index>.id_and_level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.id_and_level%` | Показывает список ID с уровнем зачарований |
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:enchantments:all.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:all.level%` | Показывает все строчки с уровнями зачарований |
-| `%itemcomponent_<slot>:enchantments:<index>.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.level%` | Показывает уровь зачарования |
+| `%itemcomponent_<slot>:enchantments:<index>.level%` <br><br> Пример: <br> `%itemcomponent_mainhand:enchantments:0.level%` | Показывает уровень зачарования |
 
 ## Другое
 | Placeholder | Описание |
