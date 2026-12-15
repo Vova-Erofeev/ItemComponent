@@ -4,28 +4,45 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации, воспроизводящейся во время поедания предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
+| | |
 | `%itemcomponent_<slot>:consumable:consume_seconds%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:consume_seconds%` | Показывает количество секунд для съедания предмета |
+| | |
 | `%itemcomponent_<slot>:consumable:has_consume_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:has_consume_particles%` | Показывает, выделяются ли частицы при съедании предмета <br><br> `false` / `true` |
+| | |
 | `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука, воспроизводящегося во время съедания предмета |
 
 ## on_consume_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.all.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.type%` | Показывает все строчки с типом эффектов при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк <br><br> **В других примерах: его значения используются, как `<index_1>` (счёт с 0)** |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.all.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.type%` | Показывает все строчки с типом эффектов при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.type%` | Показывает тип эффекта при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly` |
 
 ### on_consume_effects/type/apply_effects
 | Placeholder | Описание |
 |-|-|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.all.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.effects.count%` | Показывает все строчки с количеством применяемых эффектов |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов <br><br> **В других примерах: его значения используются, как `<index_2>` (счёт с 0)** |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.ambient%` | Показывает все строчки с тем, должны ли эффекты быть менее навязчивыми на экране <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране <br><br> `false` / `true` |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.amplifier%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.amplifier%` | Показывает все строчки с силой эффектов |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.amplifier%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.amplifier%` | Показывает силу эффекта |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.duration%` | Показывает все строчки с длительностью эффектов |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.duration%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.duration%` | Показывает длительность эффекта |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.id%` | Показывает все строчки с ID эффектов |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.id%` | Показывает ID эффекта |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.show_icon%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.show_icon%` | Показывает все строчки с тем, отображаются ли иконки эффектов <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.show_icon%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_icon%` | Показывает, отображается ли иконка эффекта <br><br> `false` / `true` |
+|ㅤ|ㅤ|
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.show_particles%` | Показывает все строчки с тем, отображаются ли частицы от эффектов <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.show_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.show_particles%` | Показывает, отображаются ли частицы от эффекта <br><br> `false` / `true` |
-
+|ㅤ|ㅤ|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.probability%` | Показывает все строчки с шансами срабатывания эффекта |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.probability%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.probability%` | Показывает шанс срабатывания эффекта |
 
