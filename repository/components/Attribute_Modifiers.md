@@ -3,7 +3,7 @@
 
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:count%` | Показывает количество модификаторов <br><br> **В других примерах используется, как `<index>` (счёт с 0)** |
+| `%itemcomponent_<slot>:attribute_modifiers:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:count%` | Показывает количество модификаторов <br><br> **В других примерах: его значения используются, как `<index>` (счёт с 0)** |
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.amount%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.amount%` | Показывает числовое значение модификатора |
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.id%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.id%` | Показывает уникальный ID модификатора |
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.operation%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.operation%` | Показывает тип операции модификатора |
