@@ -40,13 +40,13 @@
 ### type
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.display.type%` <br><br> Примеры: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.type%` | Показывает все строчки с режимами отображения модификаторов |
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.type%` <br><br> Примеры: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.type%` | Показывает режим отображения модификатора <br><br> `default`, `hidden`, `override` |
+| `%itemcomponent_<slot>:attribute_modifiers:all.display.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.type%` | Показывает все строчки с режимами отображения модификаторов <br><br> `default`, `hidden`, `override` |
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.type%` | Показывает режим отображения модификатора <br><br> `default`, `hidden`, `override` |
 
 ### value
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:all.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%` | Показывает все строчки с текстом модификаторов без форматирования (если режим `override`) |
-| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%` | Показывает текст модификатора без форматирования (если режим `override`) |
+| `%itemcomponent_<slot>:attribute_modifiers:all.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:all.display.value_plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_plain%` | Показывает все строчки с текстом модификаторов без форматирования (если режим `override`) |
+| `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value%` <br> `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_plain%` <br><br> Примеры: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value%` <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_plain%` | Показывает текст модификатора без форматирования (если режим `override`) |
 | `%itemcomponent_<slot>:attribute_modifiers:all.display.value_minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:all.display.value_minimessage%` | Показывает все строчки с текстом модификаторов в формате **MiniMessage** (если режим `override`) |
 | `%itemcomponent_<slot>:attribute_modifiers:<index>.display.value_minimessage%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:0.display.value_minimessage%` | Показывает текст модификатора в формате **MiniMessage** (если режим `override`) |
