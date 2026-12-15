@@ -4,9 +4,9 @@
 ## material
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:trim:material%` <br><br> Пример: `%itemcomponent_mainhand:trim:material%` | Показывает ID материала отделки |
+| `%itemcomponent_<slot>:trim:material%` <br><br> Пример: <br> `%itemcomponent_mainhand:trim:material%` | Показывает ID материала отделки |
 
 ## pattern
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:trim:pattern%` <br><br> Пример: `%itemcomponent_mainhand:trim:pattern%` | Показывает ID шаблона отделки |
+| `%itemcomponent_<slot>:trim:pattern%` <br><br> Пример: <br> `%itemcomponent_mainhand:trim:pattern%` | Показывает ID шаблона отделки |
