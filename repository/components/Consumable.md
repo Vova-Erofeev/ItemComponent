@@ -3,10 +3,10 @@
 
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации, воспроизводящейся во время съедания предмета <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
-| `%itemcomponent_<slot>:consumable:consume_seconds%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:consume_seconds%` | Показывает количество секунд для съедания предмета  |
-| `%itemcomponent_<slot>:consumable:has_consume_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:has_consume_particles%` | Показывает, выделяются ли частицы при съедании предмета <br><br> `false` / `true` |
-| `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука, воспроизводящегося во время съедания предмета |
+| `%itemcomponent_<slot>:consumable:animation%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:animation%` | Показывает ID анимации, воспроизводящейся во время поедания <br><br> `block`, `bow`, `brush`, `bundle`, `crossbow`, `drink`, `eat`, `none`, `spear`, `spyglass`, `toot_horn`, `trident` |
+| `%itemcomponent_<slot>:consumable:consume_seconds%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:consume_seconds%` | Показывает количество секунд для съедания |
+| `%itemcomponent_<slot>:consumable:has_consume_particles%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:has_consume_particles%` | Показывает, выделяются ли частицы при съедании <br><br> `false` / `true` |
+| `%itemcomponent_<slot>:consumable:sound%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:sound%` | Показывает ID звука, воспроизводящегося во время съедания |
 
 ## on_consume_effects
 | Placeholder | Описание |
