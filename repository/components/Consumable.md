@@ -14,7 +14,7 @@
 ## on_consume_effects
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк <br><br> **В других примерах: его значения используются, как `<index_1>` (счёт с 0)** |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.count%` | Показывает количество строк <br><br> **В других примерах: его значения используются, как `<index_1>` (счёт начинается с 0)** |
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.type%` | Показывает все строчки с типом эффектов при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.type%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.type%` | Показывает тип эффекта при съедании предмета <br><br> `apply_effects`, `clear_all_effects`, `play_sound`, `remove_effects`, `teleport_randomly` |
@@ -23,7 +23,7 @@
 | Placeholder | Описание |
 |-|-|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.all.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.all.effects.count%` | Показывает все строчки с количеством применяемых эффектов |
-| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов <br><br> **В других примерах: его значения используются, как `<index_2>` (счёт с 0)** |
+| `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.count%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.count%` | Показывает количество применяемых эффектов <br><br> **В других примерах: его значения используются, как `<index_2>` (счёт начинается с 0)** |
 |ㅤ|ㅤ|
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.all.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.all.ambient%` | Показывает все строчки с тем, должны ли эффекты быть менее навязчивыми на экране <br><br> `false` / `true` |
 | `%itemcomponent_<slot>:consumable:on_consume_effects.<index_1>.effects.<index_2>.ambient%` <br><br> Пример: <br> `%itemcomponent_mainhand:consumable:on_consume_effects.0.effects.0.ambient%` | Показывает, должен ли эффект быть менее навязчивым на экране <br><br> `false` / `true` |
