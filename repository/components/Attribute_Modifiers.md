@@ -3,7 +3,7 @@
 
 | Placeholder | Описание |
 |-|-|
-| `%itemcomponent_<slot>:attribute_modifiers:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:count%` | Показывает количество модификаторов на предмете <br><br> **В других примерах: его значения используются, как `<index>` (счёт с 0)** |
+| `%itemcomponent_<slot>:attribute_modifiers:count%` <br><br> Пример: <br> `%itemcomponent_mainhand:attribute_modifiers:count%` | Показывает количество модификаторов на предмете <br><br> **В других примерах: его значения используются, как `<index>` (счёт начинается с 0)** |
 
 ## amount
 | Placeholder | Описание |
